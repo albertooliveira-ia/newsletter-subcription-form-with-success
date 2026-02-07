@@ -1,0 +1,137 @@
+@font-face{
+    font-family: MyFont;
+    src: url(assets/fonts/Roboto-Regular.ttf)
+}
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Blue-800: hsl(234, 29%, 20%);
+    --Blue-700: hsl(235, 18%, 26%);
+    --Grey: hsl(0, 0%,58%);
+    --White: hsl(0, 0%, 100%);
+    --Red: hsl(4, 100%, 67%);
+}
+body{
+    font-family: MyFont;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--Blue-700);
+}
+.card{
+    display: flex;
+    width: 700px;
+    background-color: var(--White);
+    padding: 30px;
+    border-radius: 20px;
+}
+.right p{
+    margin-bottom: 30px;
+}
+.right{
+    width: 60%;
+}
+.left{
+    width: 40%;
+}
+.left img{
+    width: 105%;
+}
+ul{
+    list-style-image: url(assets/images/icon-list.svg);
+}
+ul li{
+    margin-bottom: 10px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+label{
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: black;
+    font-size: small;
+}
+input{
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+    border: 1px solid hsl(231, 7%, 60%);
+}
+button{
+    font-family: inherit;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: var(--Blue-800);
+    color: var(--White);
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: var(--Red);
+    transition: all 1s;
+}
+h1{
+    font-size: 50px;
+    color: var(--Blue-800);
+    margin-bottom: 20px;
+}
+.hide{
+    display: none;
+}
+.card-2{
+    background-color: var(--White);
+    width: 400px;
+    padding: 60px;
+    border-radius: 20px;
+}
+.card-2 h1{
+    font-size: 40px;
+}
+.icon-card-2{
+    width: 50px;
+}
+.card-2 button{
+    width: 100%;
+}
+
+@media (max-width:768px){
+    .card{
+        flex-direction: column-reverse;
+        width: 95%;
+        padding: 0;
+    }
+    body{
+        padding: 0;
+        margin: 0;
+    }
+    .card h1{
+        font-size: 30px;
+    }
+    .right{
+        width: 100%;
+        padding: 20px;
+    }
+    .left{
+        width: 95.3%;
+    }
+    .left img{
+        content: url(assets/images/illustration-sign-up-mobile.svg);
+    }
+    form{
+        width: 90%;
+    }
+    .card-2{
+        min-height: 100vh;
+    }
+}
